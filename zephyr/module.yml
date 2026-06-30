@@ -1,0 +1,4 @@
+name: ogg
+build:
+  cmake-ext: True
+  kconfig-ext: True
